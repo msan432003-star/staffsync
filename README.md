@@ -66,3 +66,8 @@ Create them with `POST /api/auth/register` (for example in Postman):
 | /api/attendance | mark and view attendance |
 | /api/announcements | post and read announcements |
 | /api/training | training programs |
+
+## Screenshots
+![Home](screenshots/01-home.png)
+![Dashboard](screenshots/03-hr-dashboard.png)
+![Leaves](screenshots/05-leaves-hr.png)
